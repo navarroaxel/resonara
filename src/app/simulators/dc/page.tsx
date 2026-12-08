@@ -9,7 +9,7 @@ import { DCHeaderSubtitle } from "@/components/dc/DCHeaderSubtitle";
 import { SimulatorHeader } from "@/components/ui/SimulatorHeader";
 
 export const metadata: Metadata = {
-  title: "Resonara — Kirchhoff CC",
+  title: "Electrotecnia — Kirchhoff CC",
   description:
     "Simulador interactivo de circuitos resistivos con KVL, ley de corrientes de Kirchhoff y análisis de mallas.",
 };

@@ -18,7 +18,7 @@ export async function generateMetadata({
   const doc = getSolved((await params).slug);
   if (!doc) return {};
   return {
-    title: `${plain(doc.title)} — Resonara`,
+    title: `${plain(doc.title)} — Electrotecnia`,
     description: plain(doc.summary),
   };
 }

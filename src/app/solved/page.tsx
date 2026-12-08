@@ -4,7 +4,7 @@ import { Rich } from "@/components/math/Tex";
 import { SOLVED_GROUPS } from "@/content/solved";
 
 export const metadata: Metadata = {
-  title: "Ejercicios resueltos — Resonara",
+  title: "Ejercicios resueltos — Electrotecnia",
   description:
     "Ejercicios resueltos paso a paso de las guías de problemas de Electrotécnica I (UTN FRBA).",
 };

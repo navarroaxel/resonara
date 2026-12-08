@@ -18,7 +18,7 @@ export async function generateMetadata({
   const unit = getUnit((await params).slug);
   if (!unit) return {};
   return {
-    title: `Unidad ${unit.n}: ${plain(unit.title)} — Resonara`,
+    title: `Unidad ${unit.n}: ${plain(unit.title)} — Electrotecnia`,
     description: plain(unit.summary),
   };
 }

@@ -366,7 +366,7 @@ export const T = {
     homeSolvedCount: "ejercicio resuelto",
     siteLabs: "Laboratorios",
     siteSims: "Simuladores",
-    siteTagline: "Electrotécnica I - UTN - FRBA - Ing. Eléctrica",
+    siteTagline: "UTN - FRBA - Ing. Eléctrica",
     siteMenu: "Secciones del sitio",
     homeHeading: "Electrotécnica I, todo en un lugar",
     homeIntro:
@@ -407,7 +407,7 @@ export const T = {
       "Acoplamiento magnético: transformador, inductancia mutua y bornes homólogos.",
     simDescLoci:
       "Lugares geométricos de la resonancia paralela RLC en 11 pasos.",
-    lociMetaTitle: "Resonara — Lugares Geométricos",
+    lociMetaTitle: "Electrotecnia — Lugares Geométricos",
     lociMetaDesc:
       "Método gráfico de lugares geométricos para encontrar la resonancia en un circuito paralelo RLC.",
     lociPageSubtitle: "Lugares geométricos — Resonancia en paralelo RLC",
@@ -825,7 +825,7 @@ export const T = {
     homeSolvedCount: "solved exercise",
     siteLabs: "Labs",
     siteSims: "Simulators",
-    siteTagline: "Electrotécnica I - UTN - FRBA - Electrical Eng.",
+    siteTagline: "UTN - FRBA - Electrical Eng.",
     siteMenu: "Site sections",
     homeHeading: "Electrical Engineering I, all in one place",
     homeIntro:
@@ -862,7 +862,7 @@ export const T = {
     simDescMagnetic:
       "Magnetic coupling: transformer, mutual inductance and homologous terminals.",
     simDescLoci: "Geometric loci of parallel RLC resonance in 11 steps.",
-    lociMetaTitle: "Resonara — Geometric Loci",
+    lociMetaTitle: "Electrotecnia — Geometric Loci",
     lociMetaDesc:
       "Graphical geometric loci method to find resonance in a parallel RLC circuit.",
     lociPageSubtitle: "Geometric loci — Parallel RLC resonance",

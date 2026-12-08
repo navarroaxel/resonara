@@ -6,7 +6,7 @@ import { Footer } from "@/components/ui/Footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Resonara",
+  title: "Electrotecnia",
   description:
     "Electrotécnica I (UTN FRBA): apuntes, laboratorios y simuladores interactivos de circuitos eléctricos.",
 };

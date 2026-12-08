@@ -20,7 +20,7 @@ Five sections, all under one header (`SiteHeader`) and one global footer (root `
 | ------------- | -------------------------------------------------------------------------------------------------------- |
 | `/`           | Home                                                                                                     |
 | `/notes`      | Course notes (8 units), `/notes/[slug]`; content in `src/content/apuntes/u1..u8.ts`                      |
-| `/solved`     | Solved problem-set exercises (starting with GP Unit 4, ex. 409); content in `src/content/solved/`          |
+| `/solved`     | Solved problem-set exercises (starting with GP Unit 4, ex. 409); content in `src/content/solved/`        |
 | `/exams`      | Exam study material: theory sheets and solved exercises from past exams; content in `src/content/exams/` |
 | `/labs`       | Lab assignments ported from the sibling `voltio` project (TP1–TP4)                                       |
 | `/simulators` | Simulators (table below)                                                                                 |

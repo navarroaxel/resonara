@@ -4,7 +4,7 @@ import { Rich } from "@/components/math/Tex";
 import { UNITS } from "@/content/apuntes";
 
 export const metadata: Metadata = {
-  title: "Apuntes — Resonara",
+  title: "Apuntes — Electrotecnia",
   description:
     "Teoría de Electrotécnica I (UTN FRBA): de corriente continua a circuitos magnéticos.",
 };

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { LabNav } from "@/labs/components/ui/LabNav";
 
 export const metadata: Metadata = {
-  title: "Laboratorios — Resonara",
+  title: "Laboratorios — Electrotecnia",
   description:
     "Trabajos prácticos de Electrotécnica I (UTN FRBA): mediciones, curvas teóricas, informes y el analizador Fluke 435.",
 };

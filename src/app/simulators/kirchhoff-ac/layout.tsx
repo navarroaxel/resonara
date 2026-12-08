@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { KirchhoffACProvider } from "@/store/kirchhoff-ac-store";
 
 export const metadata: Metadata = {
-  title: "Resonara — Kirchhoff CA",
+  title: "Electrotecnia — Kirchhoff CA",
   description:
     "Simulador CA de análisis de mallas con corrección del factor de potencia.",
 };

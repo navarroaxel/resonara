@@ -27,7 +27,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-5">
           <Link href="/" className="flex items-baseline gap-2">
             <span className="text-lg font-bold tracking-tight text-blue-600">
-              Resonara
+              Electrotecnia
             </span>
             <span className="hidden text-xs text-neutral-500 sm:inline dark:text-neutral-400">
               {t(lang, "siteTagline")}

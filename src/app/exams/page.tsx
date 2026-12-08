@@ -4,7 +4,7 @@ import { Rich } from "@/components/math/Tex";
 import { EXAM_GROUPS } from "@/content/exams";
 
 export const metadata: Metadata = {
-  title: "Exámenes — Resonara",
+  title: "Exámenes — Electrotecnia",
   description:
     "Teoría y ejercicios de parciales y finales de Electrotécnica I (UTN FRBA).",
 };

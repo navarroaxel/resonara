@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { RLCProvider } from "@/store/rlc-store";
 
 export const metadata: Metadata = {
-  title: "Resonara — RLC CA",
+  title: "Electrotecnia — RLC CA",
   description: "Simulador interactivo de circuitos RLC en corriente alterna.",
 };
 
