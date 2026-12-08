@@ -111,6 +111,21 @@ export function HomeView({
           {t(lang, "homeFlukeCta")} →
         </span>
       </Link>
+
+      <Link
+        href="/casio-programs"
+        className="mt-4 flex flex-col gap-1 rounded-xl border border-neutral-200 bg-white p-5 transition-colors hover:border-blue-400 sm:flex-row sm:items-center sm:justify-between sm:gap-6 dark:border-neutral-800 dark:bg-neutral-900 dark:hover:border-blue-600"
+      >
+        <div>
+          <h2 className="text-lg font-semibold">{t(lang, "homeCasioTitle")}</h2>
+          <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-300">
+            {t(lang, "homeCasioDesc")}
+          </p>
+        </div>
+        <span className="shrink-0 text-sm font-medium text-blue-700 dark:text-blue-300">
+          {t(lang, "homeCasioCta")} →
+        </span>
+      </Link>
     </main>
   );
 }

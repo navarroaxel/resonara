@@ -387,6 +387,10 @@ export const T = {
     homeFlukeDesc:
       "Capturas del analizador Fluke 435 del lab de poliarmónicas, y un simulador que las reproduce.",
     homeFlukeCta: "Ver el Fluke",
+    homeCasioTitle: "Programas para la Casio",
+    homeCasioDesc:
+      "POLIARM, TRIFAS y POLITRI para las Casio fx-9860G y fx-9750GII: poliarmónicas y trifásicos, con descarga y ejemplos resueltos.",
+    homeCasioCta: "Ver los programas",
     notesIndexTitle: "Apuntes",
     notesIndexIntro:
       "Teoría de la cátedra de Electrotécnica I (UTN FRBA): fórmulas, deducciones y enlaces a los simuladores y laboratorios de cada tema.",
@@ -853,6 +857,10 @@ export const T = {
     homeFlukeDesc:
       "Fluke 435 analyzer captures from the polyharmonic lab, and a simulator that reproduces them.",
     homeFlukeCta: "See the Fluke",
+    homeCasioTitle: "Casio calculator programs",
+    homeCasioDesc:
+      "POLIARM, TRIFAS and POLITRI for the Casio fx-9860G and fx-9750GII: polyharmonic and three-phase circuits, with downloads and worked examples (page in Spanish).",
+    homeCasioCta: "See the programs",
     notesIndexTitle: "Notes",
     notesIndexIntro:
       "Course theory of Electrotécnica I (UTN FRBA): formulas, derivations and links to the simulators and labs of each topic. The notes themselves are in Spanish.",
