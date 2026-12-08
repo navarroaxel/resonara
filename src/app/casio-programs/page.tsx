@@ -76,12 +76,11 @@ export default function CasioProgramsPage() {
             Programas para la calculadora Casio
           </h1>
           <p className="mt-3 text-neutral-600 dark:text-neutral-300">
-            Tres programas en Basic compatibles con las Casio fx-9860G,
-            fx-9750GII y otros modelos de la misma familia, para resolver los
-            ejercicios de la cátedra: circuitos poliarmónicos y sistemas
-            trifásicos. Cada programa es un menú que se maneja con las flechas y{" "}
+            Programas en Basic para las Casio fx-9860G, fx-9750GII y modelos de
+            la misma familia: circuitos poliarmónicos y sistemas trifásicos.
+            Cada programa es un menú que se maneja con las flechas y{" "}
             <code className={codeCls}>EXE</code> (o con el número chico de cada
-            ítem), y solo se tipean valores.
+            ítem); solo se tipean valores.
           </p>
           <p className="mt-3 text-sm">
             <a
