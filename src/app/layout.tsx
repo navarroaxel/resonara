@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
-import { DCProvider } from "@/store/dc-store";
 import { UIProvider } from "@/store/ui-store";
+import { SiteHeader } from "@/components/ui/SiteHeader";
+import { Footer } from "@/components/ui/Footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Resonara",
-  description: "Simuladores interactivos de circuitos eléctricos.",
+  description:
+    "Electrotécnica I (UTN FRBA): apuntes, laboratorios y simuladores interactivos de circuitos eléctricos.",
 };
 
 export default function RootLayout({
@@ -33,7 +35,9 @@ export default function RootLayout({
       </head>
       <body className="bg-white text-neutral-900 antialiased dark:bg-neutral-900 dark:text-neutral-100">
         <UIProvider>
-          <DCProvider>{children}</DCProvider>
+          <SiteHeader />
+          {children}
+          <Footer />
         </UIProvider>
         <Analytics />
       </body>

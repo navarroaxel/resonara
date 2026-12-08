@@ -80,7 +80,8 @@ export const T = {
 
     // DC Kirchhoff simulator
     dcPageTitle: "Kirchhoff CC",
-    dcPageSubtitle: "Simulador CC — KVL, KCL y Análisis de Mallas",
+    dcPageSubtitle:
+      "Simulador CC — KVL, Ley de corrientes de Kirchhoff y Análisis de Mallas",
     navRlcLink: "Ir al simulador RLC CA",
     navDcLink: "Ir al simulador CC",
     dcParamsTitle: "Parámetros del circuito",
@@ -103,7 +104,7 @@ export const T = {
     kvlLoop1: "Malla 1",
     kvlLoop2: "Malla 2",
     kvlLoop3: "Malla 3",
-    kclTitle: "Ley de Corrientes de Kirchhoff (KCL)",
+    kclTitle: "Ley de Corrientes de Kirchhoff",
     kclNodeA: "Nodo A",
     kclNodeB: "Nodo B",
     kclBalance: "Balance",
@@ -356,6 +357,56 @@ export const T = {
 
     // Geometric loci simulator
     navLociTab: "Lugares Geom.",
+    siteHome: "Inicio",
+    siteNotes: "Apuntes",
+    siteExams: "Exámenes",
+    siteSolved: "Resueltos",
+    homeSolvedDesc:
+      "Ejercicios de las guías de problemas resueltos paso a paso, con diagramas y verificación numérica.",
+    homeSolvedCount: "ejercicio resuelto",
+    siteLabs: "Laboratorios",
+    siteSims: "Simuladores",
+    siteTagline: "Electrotécnica I - UTN - FRBA - Ing. Eléctrica",
+    siteMenu: "Secciones del sitio",
+    homeHeading: "Electrotécnica I, todo en un lugar",
+    homeIntro:
+      "Apuntes, exámenes, laboratorios y simuladores para Ingeniería en Energía Eléctrica de la UTN FRBA. Todo corre en tu navegador.",
+    homeNotesDesc:
+      "Apuntes de la materia: Thévenin, circuitos con acoplamiento magnético, corriente alterna y poliarmónicos.",
+    homeLabsDesc: "Informes de laboratorio y el analizador Fluke 435.",
+    homeSimsDesc:
+      "Circuitos configurables para visualizar tensiones, fasores, Bode y potencias.",
+    homeExercisesTitle: "Exámenes",
+    homeExercisesDesc:
+      "Teoría del 2.º parcial. Ejercicios de parciales y finales, próximamente.",
+    homeUnits: "unidades",
+    homeExamsCount: "hoja de estudio",
+    homeLabsCount: "TPs",
+    homeSimsCount: "simuladores",
+    homeFlukeTitle: "Laboratorios con el Fluke",
+    homeFlukeDesc:
+      "Capturas del analizador Fluke 435 del lab de poliarmónicas, y un simulador que las reproduce.",
+    homeFlukeCta: "Ver el Fluke",
+    notesIndexTitle: "Apuntes",
+    notesIndexIntro: "Teoría de la cátedra de Electrotécnica I (UTN FRBA).",
+    unitLabel: "Unidad",
+    labsIndexTitle: "Laboratorios",
+    simsIndexTitle: "Simuladores",
+    simsIndexIntro:
+      "Cambiá los parámetros y mirá al instante cómo responde el circuito.",
+    simDescDc:
+      "Circuito resistivo de tres mallas: KVL, ley de corrientes de Kirchhoff y análisis de mallas.",
+    simDescRcDc:
+      "Carga y descarga de un capacitor: transitorio RC en continua.",
+    simDescRlc: "RLC serie y paralelo: Bode, fasores, potencias y resonancia.",
+    simDescKirchhoffAc:
+      "Mallas en corriente alterna con impedancias complejas.",
+    simDescThreePhase:
+      "Sistema trifásico RST: método de Aron y corrección del factor de potencia.",
+    simDescMagnetic:
+      "Acoplamiento magnético: transformador, inductancia mutua y bornes homólogos.",
+    simDescLoci:
+      "Lugares geométricos de la resonancia paralela RLC en 11 pasos.",
     lociMetaTitle: "Resonara — Lugares Geométricos",
     lociMetaDesc:
       "Método gráfico de lugares geométricos para encontrar la resonancia en un circuito paralelo RLC.",
@@ -765,6 +816,52 @@ export const T = {
 
     // Geometric loci simulator
     navLociTab: "Geom. Loci",
+    siteHome: "Home",
+    siteNotes: "Notes",
+    siteExams: "Exams",
+    siteSolved: "Solved",
+    homeSolvedDesc:
+      "Problem-set exercises solved step by step, with diagrams and numerical checks.",
+    homeSolvedCount: "solved exercise",
+    siteLabs: "Labs",
+    siteSims: "Simulators",
+    siteTagline: "Electrotécnica I - UTN - FRBA - Electrical Eng.",
+    siteMenu: "Site sections",
+    homeHeading: "Electrical Engineering I, all in one place",
+    homeIntro:
+      "Notes, exams, labs and simulators for Electric Power Engineering (Ingeniería en Energía Eléctrica) at UTN FRBA. Everything runs in your browser.",
+    homeNotesDesc:
+      "Course notes: Thévenin, magnetically coupled circuits, AC and polyharmonic circuits.",
+    homeLabsDesc: "Lab reports and the Fluke 435 analyzer.",
+    homeSimsDesc:
+      "Configurable circuits to visualize voltages, phasors, Bode plots and power.",
+    homeExercisesTitle: "Exams",
+    homeExercisesDesc:
+      "Midterm 2 theory. Midterm and final exam exercises coming soon.",
+    homeUnits: "units",
+    homeExamsCount: "study sheet",
+    homeLabsCount: "labs",
+    homeSimsCount: "simulators",
+    homeFlukeTitle: "Labs with the Fluke",
+    homeFlukeDesc:
+      "Fluke 435 analyzer captures from the polyharmonic lab, and a simulator that reproduces them.",
+    homeFlukeCta: "See the Fluke",
+    notesIndexTitle: "Notes",
+    notesIndexIntro: "Electrotécnica I course theory (UTN FRBA).",
+    unitLabel: "Unit",
+    labsIndexTitle: "Labs",
+    simsIndexTitle: "Simulators",
+    simsIndexIntro:
+      "Change the parameters and see the circuit respond instantly.",
+    simDescDc: "Three-mesh resistive circuit: KVL, KCL and mesh analysis.",
+    simDescRcDc: "Capacitor charge and discharge: RC transient under DC.",
+    simDescRlc: "Series and parallel RLC: Bode, phasors, power and resonance.",
+    simDescKirchhoffAc: "AC mesh analysis with complex impedances.",
+    simDescThreePhase:
+      "Three-phase RST system: Aron's method and power factor correction.",
+    simDescMagnetic:
+      "Magnetic coupling: transformer, mutual inductance and homologous terminals.",
+    simDescLoci: "Geometric loci of parallel RLC resonance in 11 steps.",
     lociMetaTitle: "Resonara — Geometric Loci",
     lociMetaDesc:
       "Graphical geometric loci method to find resonance in a parallel RLC circuit.",

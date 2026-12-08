@@ -4,16 +4,22 @@ Interactive RLC circuit simulator with real-time phasor, Bode, and time-domain a
 
 Built with Next.js 16, React 19, TypeScript 5 strict, Tailwind CSS v4, and Canvas 2D — no runtime chart dependencies.
 
+## Site
+
+- **`/notes`** — course theory (8 units, KaTeX formulas and figures).
+- **`/labs`** — lab assignments (TP1–TP4) with measured data, including the Fluke 435 captures.
+- **`/simulators`** — the interactive simulators below.
+
 ## Simulators
 
-| Route          | Simulator                                          |
-| -------------- | -------------------------------------------------- |
-| `/`            | DC Kirchhoff — 3-mesh network                      |
-| `/rc-dc`       | RC DC transient                                    |
-| `/ac`          | AC RLC series/parallel — phasor, Bode, time-domain |
-| `/three-phase` | Three-phase RST                                    |
-| `/magnetic`    | Magnetic coupling (transformer)                    |
-| `/loci`        | Geometric loci — parallel RLC resonance            |
+| Route                     | Simulator                                          |
+| ------------------------- | -------------------------------------------------- |
+| `/simulators/dc`          | DC Kirchhoff — 3-mesh network                      |
+| `/simulators/rc-dc`       | RC DC transient                                    |
+| `/simulators/ac`          | AC RLC series/parallel — phasor, Bode, time-domain |
+| `/simulators/three-phase` | Three-phase RST                                    |
+| `/simulators/magnetic`    | Magnetic coupling (transformer)                    |
+| `/simulators/loci`        | Geometric loci — parallel RLC resonance            |
 
 ## Features
 

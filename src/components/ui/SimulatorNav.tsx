@@ -6,13 +6,13 @@ import { useUI } from "@/store/ui-store";
 import { t } from "@/lib/i18n";
 
 const SIMULATORS = [
-  { href: "/", labelKey: "navDcTab" },
-  { href: "/rc-dc", labelKey: "navRcDcTab" },
-  { href: "/ac", labelKey: "navRlcTab" },
-  { href: "/kirchhoff-ac", labelKey: "navKirchhoffACTab" },
-  { href: "/three-phase", labelKey: "navThreePhaseTab" },
-  { href: "/magnetic", labelKey: "navMagneticTab" },
-  { href: "/loci", labelKey: "navLociTab" },
+  { href: "/simulators/dc", labelKey: "navDcTab" },
+  { href: "/simulators/rc-dc", labelKey: "navRcDcTab" },
+  { href: "/simulators/ac", labelKey: "navRlcTab" },
+  { href: "/simulators/kirchhoff-ac", labelKey: "navKirchhoffACTab" },
+  { href: "/simulators/three-phase", labelKey: "navThreePhaseTab" },
+  { href: "/simulators/magnetic", labelKey: "navMagneticTab" },
+  { href: "/simulators/loci", labelKey: "navLociTab" },
 ] as const;
 
 export function SimulatorNav() {

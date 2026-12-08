@@ -6,16 +6,22 @@ Desarrollado con Next.js 16, React 19, TypeScript 5 estricto, Tailwind CSS v4 y 
 
 Desarrollado como apoyo didáctico para la cátedra de **Electrotécnica I** de la UTN – FRBA.
 
+## Sitio
+
+- **`/notes`** — teoría de la cátedra (8 unidades, fórmulas en KaTeX y figuras).
+- **`/labs`** — trabajos prácticos (TP1–TP4) con datos medidos, incluidas las capturas del Fluke 435.
+- **`/simulators`** — los simuladores interactivos de abajo.
+
 ## Simuladores
 
-| Ruta           | Simulador                                               |
-| -------------- | ------------------------------------------------------- |
-| `/`            | CC Kirchhoff — red de 3 mallas                          |
-| `/rc-dc`       | Transitorio RC en CC                                    |
-| `/ac`          | RLC CA serie/paralelo — fasores, Bode, dominio temporal |
-| `/three-phase` | Trifásico RST                                           |
-| `/magnetic`    | Acoplamiento magnético (transformador)                  |
-| `/loci`        | Lugares geométricos — resonancia paralelo RLC           |
+| Ruta                      | Simulador                                               |
+| ------------------------- | ------------------------------------------------------- |
+| `/simulators/dc`          | CC Kirchhoff — red de 3 mallas                          |
+| `/simulators/rc-dc`       | Transitorio RC en CC                                    |
+| `/simulators/ac`          | RLC CA serie/paralelo — fasores, Bode, dominio temporal |
+| `/simulators/three-phase` | Trifásico RST                                           |
+| `/simulators/magnetic`    | Acoplamiento magnético (transformador)                  |
+| `/simulators/loci`        | Lugares geométricos — resonancia paralelo RLC           |
 
 ## Funcionalidades
 
