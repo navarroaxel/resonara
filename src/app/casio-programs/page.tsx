@@ -150,10 +150,12 @@ export default function CasioProgramsPage() {
           </h2>
           <p className="text-neutral-700 dark:text-neutral-300">
             Copiá los <code className={codeCls}>.g1m</code> a la carpeta{" "}
-            <code className={codeCls}>@MainMem</code> de la calculadora por USB.
-            Si preferís tipearlos, el listado de cada programa está en la
-            carpeta <code className={codeCls}>listings/</code> del repositorio,
-            para escribir en el modo <code className={codeCls}>PRGM</code>.
+            <code className={codeCls}>@MainMem</code> de la calculadora por USB
+            (si tu modelo no muestra la unidad, usá el software FA-124 de
+            Casio). Si preferís tipearlos, el listado de cada programa está en
+            la carpeta <code className={codeCls}>listings/</code> del
+            repositorio, para escribir en el modo{" "}
+            <code className={codeCls}>PRGM</code>.
           </p>
           <p>
             <a
@@ -201,7 +203,7 @@ export default function CasioProgramsPage() {
               Rama 1: R = 10 Ω, X<sub>L</sub> = 17,32 Ω. Rama 2: R = 20 Ω. Carga
               i<sub>3</sub> = 42,42·sen 314t + 35,35·sen(628t − 30°) +
               14,142·sen(942t + 60°). Después de{" "}
-              <code className={codeCls}>0</code> (nuevos):{" "}
+              <code className={codeCls}>1</code> (NUEVOS):{" "}
               <code className={codeCls}>ARMONICOS</code> → 1 (pico), 50, 3
               armónicas: <code className={codeCls}>1, 311, 0, 42.42, 0</code> /{" "}
               <code className={codeCls}>2, 0, 35.35, −30</code> /{" "}
@@ -275,9 +277,10 @@ export default function CasioProgramsPage() {
             <p>
               U<sub>ST</sub> = 294,2 ∠0°, secuencia RST, Z<sub>R</sub> = 10 ∠0°,
               Z<sub>S</sub> = 15 ∠30°, Z<sub>T</sub> = 10 ∠−30°.{" "}
-              <code className={codeCls}>TENSIONES</code> → 1, 5, 294.2, 0;{" "}
-              <code className={codeCls}>CARGA</code> → 1, 10, 0, 15, 30, 10,
-              −30; <code className={codeCls}>RESOLVER</code>:
+              <code className={codeCls}>TENSIONES</code> → 1 (RST), 6 (U
+              <sub>ST</sub>), 294.2, 0; <code className={codeCls}>CARGA</code> →
+              1 (estrella con neutro), 2 (no simétrica), 1 (por impedancia), 10,
+              0, 15, 30, 10, −30; <code className={codeCls}>RESOLVER</code>:
             </p>
             <p>
               I<sub>R</sub> = 16,99 ∠90°, I<sub>S</sub> = 11,32 ∠−60°, I
