@@ -25,6 +25,10 @@ Five sections, all under one header (`SiteHeader`) and one global footer (root `
 | `/labs`       | Lab assignments ported from the sibling `voltio` project (TP1–TP4)                                       |
 | `/simulators` | Simulators (table below)                                                                                 |
 
+### Casio programs (`/casio-programs`)
+
+Spanish page about the fx-9860G / fx-9750GII programs of `../casio-electrotecnia` (POLIARM, TRIFAS, POLITRI): download links point to that repo's latest GitHub release (`releases/latest/download/<NAME>.g1m` and `casio-electrotecnia.zip`; pushing a `vX.Y.Z` tag there publishes it), plus worked examples. Linked from the home page, not from the header menu.
+
 ### Simulators (`/simulators/*`)
 
 | Route                      | Simulator                                                     | Store                      |
