@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Rich } from "@/components/math/Tex";
 import { EXAM_GROUPS } from "@/content/exams";
+import { IndexHeader } from "@/components/ui/IndexHeader";
 
 export const metadata: Metadata = {
   title: "Exámenes — Electrotecnia",
@@ -18,13 +19,7 @@ function splitTitle(title: string): { main: string; date?: string } {
 export default function ExamsIndex() {
   return (
     <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-      <div className="mb-8 max-w-2xl">
-        <h1 className="text-3xl font-bold tracking-tight">Exámenes</h1>
-        <p className="mt-3 text-neutral-600 dark:text-neutral-300">
-          Teoría y ejercicios resueltos de parciales de Electrotécnica I (UTN
-          FRBA).
-        </p>
-      </div>
+      <IndexHeader titleKey="examsIndexTitle" introKey="examsIndexIntro" />
       {EXAM_GROUPS.map((g) => (
         <section key={g.title} className="mb-10">
           <h2 className="mb-3 text-lg font-semibold">{g.title}</h2>

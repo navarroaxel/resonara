@@ -49,4 +49,12 @@ describe("trifasica-sim", () => {
       triDmmReading("A", "UN", mk({ neutral: true })).value,
     ).toBeGreaterThan(0.5);
   });
+  it("Ω con inductor: es un cortocircuito y anula la R de la fase S", () => {
+    const m = mk({ energized: false, reactive: "inductor" });
+    expect(triDmmReading("ohm", "reactive", m).value).toBe(0);
+    expect(triDmmReading("ohm", "US", m).value).toBe(0);
+    expect(triDmmReading("ohm", "URS", m).value).toBe(123);
+    expect(triDmmReading("ohm", "UST", m).value).toBe(123);
+    expect(triDmmReading("ohm", "UTR", m).value).toBe(246);
+  });
 });

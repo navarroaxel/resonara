@@ -96,11 +96,18 @@ export function triDmmReading(
     }
     case "Hz":
       return val(ctx.energized && ctx.res.Us.R.re !== 0 ? F_LINEA : 0, "Hz");
-    case "ohm":
-      if (p === "UR" || p === "US" || p === "UT") return val(ctx.R, "Ω");
-      if (LINE.includes(p)) return val(2 * ctx.R, "Ω");
+    case "ohm": {
+      // El inductor ideal es un cortocircuito en continua: anula la R de la fase S.
+      const rS = ctx.reactive === "inductor" ? 0 : ctx.R;
+      if (p === "UR" || p === "UT") return val(ctx.R, "Ω");
+      if (p === "US") return val(rS, "Ω");
+      if (p === "URS") return val(ctx.R + rS, "Ω");
+      if (p === "UST") return val(rS + ctx.R, "Ω");
+      if (p === "UTR") return val(2 * ctx.R, "Ω");
       if (p === "UN") return ctx.neutral ? val(0, "Ω") : ol("Ω");
-      return ol("Ω");
+      // rama reactiva: inductor ideal = 0 Ω; capacitor = circuito abierto
+      return ctx.reactive === "inductor" ? val(0, "Ω") : ol("Ω");
+    }
     case "C":
       if (ctx.reactive === "capacitor" && (p === "reactive" || p === "US"))
         return val(capacitanceFor(ctx.X) * 1e6, "µF");

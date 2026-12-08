@@ -388,7 +388,14 @@ export const T = {
       "Capturas del analizador Fluke 435 del lab de poliarmónicas, y un simulador que las reproduce.",
     homeFlukeCta: "Ver el Fluke",
     notesIndexTitle: "Apuntes",
-    notesIndexIntro: "Teoría de la cátedra de Electrotécnica I (UTN FRBA).",
+    notesIndexIntro:
+      "Teoría de la cátedra de Electrotécnica I (UTN FRBA): fórmulas, deducciones y enlaces a los simuladores y laboratorios de cada tema.",
+    examsIndexTitle: "Exámenes",
+    examsIndexIntro:
+      "Teoría y ejercicios resueltos de parciales de Electrotécnica I (UTN FRBA).",
+    solvedIndexTitle: "Ejercicios resueltos",
+    solvedIndexIntro:
+      "Ejercicios de las guías de problemas resueltos paso a paso, con diagramas y verificación numérica.",
     unitLabel: "Unidad",
     labsIndexTitle: "Laboratorios",
     simsIndexTitle: "Simuladores",
@@ -847,7 +854,14 @@ export const T = {
       "Fluke 435 analyzer captures from the polyharmonic lab, and a simulator that reproduces them.",
     homeFlukeCta: "See the Fluke",
     notesIndexTitle: "Notes",
-    notesIndexIntro: "Electrotécnica I course theory (UTN FRBA).",
+    notesIndexIntro:
+      "Course theory of Electrotécnica I (UTN FRBA): formulas, derivations and links to the simulators and labs of each topic. The notes themselves are in Spanish.",
+    examsIndexTitle: "Exams",
+    examsIndexIntro:
+      "Theory and worked exercises from Electrotécnica I midterms (UTN FRBA). The material is in Spanish.",
+    solvedIndexTitle: "Solved exercises",
+    solvedIndexIntro:
+      "Problem-set exercises solved step by step, with diagrams and numerical checks. The material is in Spanish.",
     unitLabel: "Unit",
     labsIndexTitle: "Labs",
     simsIndexTitle: "Simulators",
