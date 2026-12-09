@@ -280,7 +280,7 @@ export const doc: Doc = {
               type: "table",
               head: ["Magnitud", "Valor"],
               rows: [
-                ["Conexión de $b_1$ y $b_2$", "serie aditiva (2 con 3)"],
+                ["Conexión de $b_1$ y $b_2$", "serie aditiva (2 con 4)"],
                 [
                   String.raw`$X_M=\sqrt{X_{L1}X_{L2}}$`,
                   String.raw`$2{,}236\ \Omega$`,
